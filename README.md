@@ -2,6 +2,11 @@
 
 [Русская версия: README.ru.md](./README.ru.md) — Russian version available.
 
+> **AI-generated code under human control.** This project was developed by
+> artificial intelligence under human direction and review. It is provided
+> "AS IS", without warranty of any kind. Read [DISCLAIMER.md](DISCLAIMER.md)
+> before use.
+
 Native Rust implementation of the Skill-Graph repair system. Detects and schedules
 automatic repair of broken `related_skills` edges across `SKILL.md` files in live roots
 and archived roots, with idle-window-aware dispatch.
@@ -220,7 +225,8 @@ skill-graph-repair/
 
 ## License
 
-MIT
+MIT · see also [DISCLAIMER.md](DISCLAIMER.md) — AI-generated code under human
+control, provided "AS IS", without warranty of any kind.
 
 Copyright (c) 2026 DScoNOIZ
 
